@@ -7,8 +7,6 @@ node_modules/
 /package-lock.json
 
 # Environment files
-.env
-**/.env
 
 # Build outputs
 Project/frontend/dist/
@@ -23,4 +21,4 @@ pnpm-debug.log*
 # OS / editor
 .DS_Store
 Thumbs.db
-.vscode/
+config.bat
